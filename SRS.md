@@ -1,25 +1,3 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<title>SRS — Task Sandbox</title>
-<style>
-body{font-family:"Liberation Serif",Times New Roman,serif;font-size:12pt;line-height:1.35;margin:2cm;color:#111}
-h1{font-size:20pt;text-align:center;margin:0 0 6pt}
-h2{font-size:16pt;margin:18pt 0 6pt;border-bottom:1px solid #999;padding-bottom:2pt}
-h3{font-size:13pt;margin:14pt 0 4pt}
-p{margin:4pt 0;text-align:justify}
-ul,ol{margin:4pt 0 4pt 18pt}
-li{margin:2pt 0}
-table{border-collapse:collapse;width:100%;margin:8pt 0;font-size:10.5pt}
-th,td{border:1px solid #777;padding:4pt 5pt;vertical-align:top}
-th{background:#e8e8e8;text-align:left}
-code,pre{font-family:"Liberation Mono",Consolas,monospace;font-size:9.5pt}
-pre{background:#f4f4f4;border:1px solid #ccc;padding:6pt;white-space:pre-wrap;margin:6pt 0}
-.small{font-size:10pt;color:#444}
-.center{text-align:center}
-</style>
-</head>
 <body>
 
 <h1>Software Requirements Specification</h1>
@@ -236,4 +214,3 @@ pre{background:#f4f4f4;border:1px solid #ccc;padding:6pt;white-space:pre-wrap;ma
 </ul>
 
 </body>
-</html>
